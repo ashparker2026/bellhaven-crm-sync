@@ -1,0 +1,8 @@
+# Direct packages for Bellhaven CRM Sync.
+# SQLite is already included with Python 3.13 (import sqlite3); it is not a pip package.
+# Install with: pip install -r requirements.txt
+requests==2.34.2
+beautifulsoup4==4.15.0
+rapidfuzz==3.14.7
+streamlit==1.68.0
+pytest==9.2.0

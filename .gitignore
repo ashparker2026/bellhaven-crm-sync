@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+
+# Credentials and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+.streamlit/secrets.toml
+
+# Local databases and private CRM extracts
+*.db
+*.sqlite
+*.sqlite3
+data/
+private/
+exports/
+crm_cache/
+
+# Scratch downloads (HTML, API samples). Do not commit these.
+.inspect/
+
+# Python caches and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
